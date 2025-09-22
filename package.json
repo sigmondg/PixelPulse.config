@@ -1,0 +1,8 @@
+{
+  "name": "tyr.imagecomparison.config",
+  "version": "1.0.4",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/River-iGaming/tyr.imagecomparison.config.git"
+  }
+}

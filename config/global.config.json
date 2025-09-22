@@ -1,0 +1,27 @@
+﻿{
+    "framework": {
+        "database": {
+            "connectionString": "Server=test-e2e-tyr.db.kore.nightking.tech; Database=tyr; Encrypt=false",
+            "trustedConnection": false,
+            "trustServerCertificate": true,
+            "multipleActiveResultSets": true,
+            "specType": {
+                "midgard-visual": {
+                    // "username": "vault",  
+                    // "password": "vault"
+                }
+            }
+        }
+    },
+    "cloud": {
+        "s3Bucket": {
+            // "secretKey": "vault",
+            // "accessKey" : "vault",
+            // "bucketName" : "vault"
+        }
+    },
+    "settings": {
+        "imageSimilarityPercentage": "100.00",
+        "tolerancePercentage": "0.05"
+      }
+}

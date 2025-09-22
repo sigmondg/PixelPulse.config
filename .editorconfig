@@ -1,0 +1,12 @@
+root = true
+
+[*]
+indent_style = tab
+
+[*.{json,yml,yaml,csproj,props,md}]
+indent_size = 2
+indent_style = space
+
+# Solution Files
+[*.sln]
+indent_style = tab

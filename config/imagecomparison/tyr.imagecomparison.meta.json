@@ -1,0 +1,4 @@
+{
+    "$schema": "https://raw.githubusercontent.com/River-iGaming/json-schema-public/master/vor/app-meta-config.schema.json",
+    "inheritFrom": []
+}
